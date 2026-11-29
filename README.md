@@ -8,7 +8,7 @@
 
 **Веб-разработчик.** Делаю сайты, ИИ-ботов, трекеры, дашборды и аналитику для малого бизнеса и MedTech.
 
-[![Портфолио](https://img.shields.io/badge/Portfolio-10%20%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-1f6f5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://mary-rnd.github.io/portfolio/)
+[![Портфолио](https://img.shields.io/badge/Portfolio-15%20%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-1f6f5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://mary-rnd.github.io/portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-24%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mary-RND?tab=repositories)
 [![Telegram](https://img.shields.io/badge/Telegram-%40marypetrova6-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/marypetrova6)
 [![VK](https://img.shields.io/badge/VK-%40marina__petrushina-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/marina_petrushina)
