@@ -9,7 +9,7 @@
 **Веб-разработчик.** Делаю сайты, ИИ-ботов, трекеры, дашборды и аналитику для малого бизнеса и MedTech.
 
 [![Портфолио](https://img.shields.io/badge/Portfolio-10%20%D0%BA%D0%B5%D0%B9%D1%81%D0%BE%D0%B2-1f6f5c?style=for-the-badge&logo=githubpages&logoColor=white)](https://mary-rnd.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-30%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mary-RND?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-24%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mary-RND?tab=repositories)
 [![Telegram](https://img.shields.io/badge/Telegram-%40marypetrova6-229ED9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/marypetrova6)
 [![VK](https://img.shields.io/badge/VK-%40marina__petrushina-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.com/marina_petrushina)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B7%20985%20728--66--55-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/79857286655)
@@ -49,41 +49,10 @@
 <a href="https://mary-rnd.github.io/portfolio/"><img src="assets/cases/portfolio.webp" alt="Портфолио веб-разработчика" width="100%"></a>
 
 **Портфолио — этот сайт**<br>
-<sub>10 кейсов, фильтры, модалки, пакеты и форма заявки. Editorial-дизайн, HTML/CSS/JS, GitHub Pages.</sub><br>
+<sub>15 кейсов, фильтры, модалки, пакеты и форма заявки. Editorial-дизайн, HTML/CSS/JS, GitHub Pages.</sub><br>
 <a href="https://mary-rnd.github.io/portfolio/">Открыть</a> · <a href="https://github.com/Mary-RND/portfolio">Код</a>
 
 </td>
-<td width="50%" valign="top">
-
-<a href="https://mary-rnd.github.io/pulse/"><img src="assets/cases/pulse.webp" alt="Pulse — командный трекер задач" width="100%"></a>
-
-**Pulse — трекер задач**<br>
-<sub>Kanban с WIP-лимитом 5, спринты, burndown, учёт часов, 4 роли. HTML/CSS/JS, localStorage.</sub><br>
-<a href="https://mary-rnd.github.io/pulse/">Демо</a> · <a href="https://github.com/Mary-RND/pulse">Код</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://mary-rnd.github.io/fieldops/"><img src="assets/cases/fieldops.webp" alt="FieldOps — заявки и выезды" width="100%"></a>
-
-**FieldOps — заявки и выезды**<br>
-<sub>PWA для диспетчеров и выездных специалистов: 4 роли, SLA-таймеры, чек-листы, акты, фото.</sub><br>
-<a href="https://mary-rnd.github.io/fieldops/">Демо</a> · <a href="https://github.com/Mary-RND/fieldops">Код</a>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://mary-rnd.github.io/tracker-cases/"><img src="assets/cases/trackers.webp" alt="Tracker Cases — 5 сценариев трекеров" width="100%"></a>
-
-**Tracker Cases — 5 сценариев**<br>
-<sub>Канбан, CRM, заявки, контент-план и найм: демо-трекеры для малого бизнеса.</sub><br>
-<a href="https://mary-rnd.github.io/tracker-cases/">Демо</a> · <a href="https://github.com/Mary-RND/tracker-cases">Код</a>
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://mary-rnd.github.io/karkas-dom-calculator/"><img src="assets/cases/calculator.webp" alt="Калькулятор каркасного дома" width="100%"></a>
@@ -93,6 +62,8 @@
 <a href="https://mary-rnd.github.io/karkas-dom-calculator/">Демо</a> · <a href="https://github.com/Mary-RND/karkas-dom-calculator">Код</a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://mary-rnd.github.io/plastic-surgery-landing/"><img src="assets/cases/plastic.webp" alt="3D-лендинг клиники пластической хирургии" width="100%"></a>
@@ -122,15 +93,13 @@
 ## Ещё кейсы
 
 - [MedTech-лендинг](https://mary-rnd.github.io/medtech-landing/) — отдельная посадочная для клиник: сайты, боты, дашборды и работа с данными. [Код](https://github.com/Mary-RND/medtech-landing)
-- [Task Dispatcher — командный центр входящих задач](https://mary-rnd.github.io/task-dispatcher/) — KPI, фокус дня, нагрузка команды, поиск дублей и сводка для планёрки. [Код](https://github.com/Mary-RND/task-dispatcher)
 - [EventFlow — участники мероприятия](https://mary-rnd.github.io/eventflow/) — CRUD, поиск и фильтры, импорт CSV с предпросмотром ошибок, бэкапы JSON. [Код](https://github.com/Mary-RND/eventflow)
 - [Route Planner — планировщик путешествий](https://mary-rnd.github.io/route-planner/) — маршрут по дням, бюджет, бронирования и чек-лист, офлайн. [Код](https://github.com/Mary-RND/route-planner)
-- [Лендинг вебинара по ИИ-аналитике](https://mary-rnd.github.io/vebinar-ii-analitik-landing/) — форма регистрации, таймер, Open Graph. [Код](https://github.com/Mary-RND/vebinar-ii-analitik-landing)
 - [ИИ-бот для VK](https://github.com/Mary-RND/vk-ai-assistant) — GigaChat API, 20 сообщений контекста, fallback на менеджера.
 - [Обезличиватель данных](https://github.com/Mary-RND/data-depersonalizer) — Excel/Word, обратная конвертация по ключу, 152-ФЗ.
 - [SportLand v2](https://mary-rnd.github.io/sport-land-v2-landing/) — лендинг вебинара «5 привычек»: прогрев, программа, кейсы до/после, форма записи. [Код](https://github.com/Mary-RND/sport-land-v2-landing)
 
-[Все публичные проекты →](https://github.com/Mary-RND?tab=repositories) · 30 публичных репозиториев.
+[Все публичные проекты →](https://github.com/Mary-RND?tab=repositories) · 24 публичных репозитория.
 
 ---
 
